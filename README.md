@@ -1,4 +1,4 @@
-# Conway's Game of Life
+# C-Game of Life
 
 A graphical implementation of Conway's Game of Life in *C* using *WinAPI*. Observe the evolution of cells and interact with the simulation in real time.
 
